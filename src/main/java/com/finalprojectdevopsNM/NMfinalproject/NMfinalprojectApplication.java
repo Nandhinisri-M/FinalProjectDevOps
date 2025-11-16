@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 @SpringBootApplication
-public class NMfinalprojectApplication {
+public class NMfinalprojectApplication{
 
 	public static void main(String[] args) {
 		SpringApplication.run(NMfinalprojectApplication.class, args);
@@ -15,7 +15,7 @@ public class NMfinalprojectApplication {
 
 	@GetMapping("/welcome")
     public String welcome() {
-        return "Welcome to TechNimbus DevOps Project by NandhiniSri!";
+        return "Welcome to TechNimbus DevOps Project by Vishnuvarthini!";
     }
 
     @GetMapping("/about")
